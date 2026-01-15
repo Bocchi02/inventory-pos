@@ -1,0 +1,78 @@
+.transaction-form {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.transaction-form .section-label {
+  font-weight: bold;
+  margin-bottom: 10px;
+  display: block;
+  font-size: 16px;
+}
+
+.transaction-form .product-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.transaction-form .product-select,
+.transaction-form .product-quantity,
+.transaction-form .product-subtotal {
+  padding: 10px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  flex: 1;
+  min-width: 120px;
+}
+
+.transaction-form .product-quantity {
+  max-width: 100px; /* reasonable width for quantity */
+  text-align: center;
+}
+
+.transaction-form .product-subtotal {
+  background-color: #f5f5f5;
+  font-weight: bold;
+  text-align: right;
+  max-width: 120px;
+}
+
+.transaction-form .add-product-btn {
+  margin-bottom: 20px;
+}
+
+.transaction-form select.select-full {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.transaction-form .form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.transaction-form .error-alert {
+  background-color: #f8d7da;
+  color: #842029;
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.transaction-form input[type="number"]::-webkit-inner-spin-button,
+.transaction-form input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
